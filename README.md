@@ -28,6 +28,3 @@ Saya seorang Game Developer sekaligus Web Developer.<br>
 ![](https://github-readme-stats.shion.dev/api?username=dzaki-fathurohman-albasri&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=dzaki-fathurohman-albasri&theme=merko&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=dzaki-fathurohman-albasri&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-![Profile Views](https://komarev.com/ghpvc/?username=dzaki-fathurohman-albasri&icon=0&color=6)
